@@ -1,0 +1,9 @@
+Enter number of integers: 3
+Enter integers: 4 1 7
+
+Parent Process
+Parent sorted array: 1 4 7 
+
+Child Process
+Child sorted array: 1 4 7 
+Child completed
